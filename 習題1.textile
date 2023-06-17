@@ -34,3 +34,7 @@ int main()
 
     return 0;
 }
+
+
+
+* 參考gpt
